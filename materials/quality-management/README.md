@@ -31,23 +31,21 @@ No prerequisites.
 | 7 | Mon 12 Oct | 3 | Analog image formation ✅ | Rossi |
 | 8 | Thu 15 Oct | 2 | Digital images and digitisation ✅ | Capponi |
 | 9 | Mon 19 Oct | 3 | Camera sensors ✅ | Capponi |
-| 10 | Thu 22 Oct | 2 | Light and illumination ✅ | Rossi |
+| 10 | Thu 22 Oct | 2 | Light and illumination · image processing ✅ | Rossi |
 | 11 | Mon 26 Oct | 3 | **Guest seminar** — Maria Brizi, TUCEP ✅ | guest |
 | 12 | Thu 29 Oct | 2 | **Guest seminar** — Silvia Polidori, Metalcom ✅ | guest |
 | 13 | Mon 2 Nov | 3 | Interest points ✅ | Capponi |
 | 14 | Thu 5 Nov | 2 | *No lecture* — both lecturers away | |
-| 15 | Mon 9 Nov | 3 | 3D optical shape measurement | Rossi |
-| 16 | Thu 12 Nov | 2 | **Guest seminar** — Elica | guest |
-| 17 | Mon 16 Nov | 3 | CMM · sonar, radar and lidar | Rossi |
-| 18 | Thu 19 Nov | 2 | *to be defined* | |
-| 19 | Mon 23 Nov | 3 | *to be defined* | |
-| 20 | Thu 26 Nov | 2 | *to be defined* | |
-| 21 | Mon 30 Nov | 3 | *to be defined* | |
-| 22 | Thu 3 Dec | 2 | *to be defined* | |
+| 15 | Mon 9 Nov | 3 | *No lecture* | |
+| 16 | Thu 12 Nov | 2 | **Guest seminar** — Elica ✅ | guest |
+| 17 | Mon 16 Nov | 3 | 3D shape from images and light (1/2): photogrammetry, stereo vision, structured light, laser scanning ✅ | Rossi |
+| 18 | Thu 19 Nov | 2 | Sonar, radar and lidar ✅ | Rossi |
+| 19 | Mon 23 Nov | 3 | 3D shape from images and light (2/2) ✅ | Rossi |
+| 20 | Thu 26 Nov | 2 | *No lecture* — inauguration of the academic year | |
+| 21 | Mon 30 Nov | 3 | Radiography, computed tomography and ultrasound | Capponi |
+| 22 | Thu 3 Dec | 2 | Thermography | Capponi |
 
-✅ delivered &nbsp;·&nbsp; 21 sessions (no lecture on 5 November), 53 hours against the 54 of the credit allocation.
-
-Sessions 18–22 will hold image processing, two more guest seminars and practical sessions. They are filled in here as they are fixed.
+✅ delivered &nbsp;·&nbsp; 19 sessions (no lecture on 5 November, 9 November and 26 November), 48 hours against the 54 of the credit allocation.
 
 ### Reserve dates
 
@@ -86,6 +84,9 @@ Slides are published here after each lecture.
 | 9 | [Camera sensors: from photons to grey levels](lectures/lec09-camera-sensors.pdf) |
 | 10 | [Light and illumination: making the defect visible](lectures/lec10-light-and-illumination.pdf) |
 | 11 | [Interest points: finding the same feature in two images](lectures/lec11-interest-points.pdf) |
+| 12 | [3D shape from images and light: photogrammetry, stereo vision, structured light and laser scanning](lectures/lec12-3d-shape-measurement.pdf) |
+| 13 | [Measuring with echoes: sonar, radar and lidar](lectures/lec13-sonar-radar-lidar.pdf) |
+| 14 | [Image processing for inspection: from pixels to a decision](lectures/lec14-image-processing.pdf) |
 
 - **[Hands-on lab](https://lollocappo.github.io/student-hub/materials/quality-management/hands-on/)** — *can a phone camera inspect a batch of washers?* Three exercises that run in the browser, each with an optional Python notebook on Colab ([source](hands-on/))
 - [Notebooks from last year](hands-on/2025-26/): image manipulation, FFT, filtering and compression
