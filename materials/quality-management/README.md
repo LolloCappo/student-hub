@@ -38,9 +38,9 @@ No prerequisites.
 | 14 | Thu 5 Nov | 2 | *No lecture* — both lecturers away | |
 | 15 | Mon 9 Nov | 3 | *No lecture* | |
 | 16 | Thu 12 Nov | 2 | **Guest seminar** — Elica ✅ | guest |
-| 17 | Mon 16 Nov | 3 | 3D shape from images and light (1/2): photogrammetry, stereo vision, structured light, laser scanning ✅ | Rossi |
+| 17 | Mon 16 Nov | 3 | 3D shape from images and light (1/2): photogrammetry, stereo vision, structured light, laser scanning ✅ | Paolucci |
 | 18 | Thu 19 Nov | 2 | Sonar, radar and lidar ✅ | Rossi |
-| 19 | Mon 23 Nov | 3 | 3D shape from images and light (2/2) ✅ | Rossi |
+| 19 | Mon 23 Nov | 3 | 3D shape from images and light (2/2) ✅ | Paolucci |
 | 20 | Thu 26 Nov | 2 | *No lecture* — inauguration of the academic year | |
 | 21 | Mon 30 Nov | 3 | Radiography, computed tomography and ultrasound | Capponi |
 | 22 | Thu 3 Dec | 2 | Thermography | Capponi |
