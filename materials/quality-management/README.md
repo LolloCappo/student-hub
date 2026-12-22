@@ -36,7 +36,7 @@ No prerequisites.
 | 12 | Thu 29 Oct | 2 | **Guest seminar** — Silvia Polidori, Metalcom ✅ | guest |
 | 13 | Mon 2 Nov | 3 | Interest points ✅ | Capponi |
 | 14 | Thu 5 Nov | 2 | *No lecture* — both lecturers away | |
-| 15 | Mon 9 Nov | 3 | *No lecture* | |
+| 15 | Mon 9 Nov | 3 | Image processing for inspection ✅ | Rossi |
 | 16 | Thu 12 Nov | 2 | **Guest seminar** — Elica ✅ | guest |
 | 17 | Mon 16 Nov | 3 | 3D shape from images and light (1/2): photogrammetry, stereo vision, structured light, laser scanning ✅ | Paolucci |
 | 18 | Thu 19 Nov | 2 | Sonar, radar and lidar ✅ | Rossi |
@@ -45,7 +45,7 @@ No prerequisites.
 | 21 | Mon 30 Nov | 3 | Radiography, computed tomography and ultrasound | Capponi |
 | 22 | Thu 3 Dec | 2 | Thermography | Capponi |
 
-✅ delivered &nbsp;·&nbsp; 19 sessions (no lecture on 5 November, 9 November and 26 November), 48 hours against the 54 of the credit allocation.
+✅ delivered &nbsp;·&nbsp; 20 sessions (no lecture on 5 November and 26 November), 51 hours against the 54 of the credit allocation.
 
 ### Reserve dates
 
